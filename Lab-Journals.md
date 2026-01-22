@@ -1,0 +1,4 @@
+
+# Week 1: In this lab, I successfully configured my AWS Academy Sandbox environment and verified access using the AWS Academy Terminal by running the aws sts get-caller-identity command. I accessed the AWS Management Console from the Sandbox and launched an Amazon EC2 instance running Amazon Linux using the t3.micro free tier. A new security group was created to allow inbound SSH access, and the instance was confirmed to be running in the EC2 dashboard.
+
+To access the instance, I downloaded the provided .pem key file and used Windows PowerShell with the OpenSSH client to establish an SSH connection to the EC2 instance. By navigating to the directory containing the key file and using the ssh -i command, I successfully authenticated without a password and accessed the remote Linux system. This setup confirmed proper configuration of the AWS Sandbox, EC2 instance, security settings, and SSH connectivity from a Windows host.
